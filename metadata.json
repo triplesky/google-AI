@@ -1,0 +1,5 @@
+{
+  "name": "TerraLens AI",
+  "description": "A high-fidelity 3D interactive globe powered by Gemini. Explore the world with real-time AI insights, satellite imagery, and seamless navigation.",
+  "requestFramePermissions": []
+}
